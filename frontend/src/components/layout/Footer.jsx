@@ -9,6 +9,7 @@ const quickLinks = [
   { label: 'Events', to: '/events' },
   { label: 'Members', to: '/members' },
   { label: 'Contact', to: '/contact' },
+  { label: 'Admin', to: '/admin/login' },
 ];
 
 /* Inline SVG brand icons (lucide-react removed these in v0.400+) */
